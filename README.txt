@@ -1,27 +1,11 @@
-SKY WAVE WEBSITE — GITHUB PAGES PACKAGE
+SKYWAVE WEBSITE — UPDATED MULTI-PAGE PACKAGE
 
-This is a static, multi-page website. It does not require npm, a server, or a build step.
+Includes home, shop, about, branches, contact, 20 department pages, and four individual branch pages (Kutus, Kerugoya, Ruai and Nairobi).
 
-PAGES INCLUDED
-- index.html (home)
-- shop.html (all 20 departments)
-- about.html
-- branches.html
-- contact.html
-- departments/ (20 separate category pages)
-- photo-credits.html
+Brand updates: uploaded SkyWave logo added across pages; SkyWave spelling standardized; uploaded Kifaru Pay artwork added to the homepage; social icons styled to match the supplied reference. Facebook, email, LinkedIn and WhatsApp links are active. X, Pinterest and Telegram icons are visible but need the official profile URLs before they can be linked.
 
-GITHUB PAGES STEPS
-1. Create a new public GitHub repository for Sky Wave.
-2. Extract this ZIP on your computer.
-3. Upload the CONTENTS of this folder to the repository root (index.html must be at the top level).
-4. Open repository Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch, branch main, folder /(root), then Save.
-6. Wait for GitHub Pages to publish and open the generated website link.
+No product prices are shown. Product enquiries use WhatsApp +254 721 411 104. Product range descriptions are illustrative; confirm actual inventory and availability with SkyWave.
 
-IMPORTANT BEFORE LAUNCH
-- Add the original Sky Wave logo file as assets/skywave-logo.png (transparent PNG preferred). The current header shows a text fallback until the real logo is supplied.
-- Product photos are illustrative category images. Confirm image-use permissions and replace with company-owned or supplier-approved product photos before commercial advertising. See photo-credits.html.
-- Product names are a suggested catalogue, not verified stock. Confirm actual inventory with Sky Wave before launch.
-- No prices are shown. Product enquiries go to WhatsApp +254 721 411 104.
-- Social platforms are named but no handles are linked because exact profile URLs have not been confirmed.
+The existing ZIP's 20 department images remain in place as distinct category images. Product photos on the original package were representative department images, not 10–15 individual item photos per category. This update does not claim that a full per-product Google image catalogue has been added.
+
+Upload the contents of this ZIP to the repository root (index.html at top level) and publish with GitHub Pages from main / (root).
