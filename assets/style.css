@@ -42,3 +42,13 @@
 .footer-social{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:14px;margin-top:10px}
 .footer-social a{display:inline;color:inherit;background:none;border:0;border-radius:0;padding:0;width:auto;height:auto;text-decoration:underline;text-underline-offset:3px;font-size:13px;font-weight:600;line-height:1.5}
 .footer-social a:hover,.footer-social a:focus-visible{color:var(--orange);background:none;border:0}
+
+
+/* About page: annual team camp and Kifaru Pay highlights */
+.about-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.about-highlight{padding:26px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--orange)}
+.about-highlight h3{font:800 24px Outfit,sans-serif;margin:10px 0}
+.about-highlight p:not(.eyebrow){font-size:13px;line-height:1.8;color:#666;margin:0}
+.about-kifaru{display:grid;grid-template-columns:1fr 150px;align-items:center;gap:18px}
+.about-kifaru img{display:block;width:100%;max-height:180px;object-fit:contain}
+@media(max-width:760px){.about-highlights{grid-template-columns:1fr}.about-kifaru{grid-template-columns:1fr}.about-kifaru img{max-height:220px}}
